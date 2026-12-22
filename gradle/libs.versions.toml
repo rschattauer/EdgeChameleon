@@ -3,12 +3,12 @@ androidCompileSdk = "37"
 androidMinSdk = "23"
 androidSampleMinSdk = "28"
 androidTargetSdk = "36"
-agp = "9.5.1"
-kotlin = "2.4.21"
-composeMultiplatform = "1.12.2"
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeMultiplatform = "1.13.0"
 kotlinxCoroutines = "1.11.0"
 mavenPublish = "0.37.0"
-ktfmt = "0.28.0"
+ktfmt = "0.29.0"
 klibsIoNotifier = "0.0.1"
 
 [libraries]
@@ -17,7 +17,7 @@ compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", v
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "composeMultiplatform" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
-androidx-core = "androidx.core:core:1.19.1"
+androidx-core = "androidx.core:core:1.20.0"
 androidx-activity-compose = "androidx.activity:activity-compose:1.13.0"
 androidx-navigation-compose = "androidx.navigation:navigation-compose:2.10.2"
 androidx-compose-ui-test-junit4 = "androidx.compose.ui:ui-test-junit4:1.12.1"
